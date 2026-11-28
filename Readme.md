@@ -19,7 +19,7 @@ Desarrollador apasionado por crear herramientas que simplifican el día a día. 
 
 - **[CodeAdventure](https://www.codeadventure.app/)** - Mi enfoque actual: revolucionar el aprendizaje y la interacción con el código mediante una experiencia inmersiva.
 - **[GFG Kids](https://www.gfgkids.es/)** - Plataforma enfocada en el desarrollo de habilidades y aprendizaje tecnológico para las nuevas generaciones.
-- **[NexusCad](https://github.com/JaviFRx/NexusCad)** - Motor de **automatización de diseño paramétrico** y configuración técnica. Permite la generación dinámica de modelos 3D y documentación técnica mediante reglas lógicas personalizadas, optimizando los flujos de ingeniería.
+- **[ModelSolid](https://github.com/JaviFRx/NexusCad)** - Motor de **automatización de diseño paramétrico** y configuración técnica. Permite la generación dinámica de modelos 3D y documentación técnica mediante reglas lógicas personalizadas, optimizando los flujos de ingeniería.
   
 ### 🦾 Ingeniería y Automatización (Mundo Físico)
 - **Programación de Robótica Kuka** - Desarrollo de lógica de control para brazos robóticos en entornos industriales. Implementación de **ciclos 100% autónomos**, optimización de trayectorias y seguridad operativa.
